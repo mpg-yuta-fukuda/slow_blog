@@ -21,7 +21,7 @@
     </section>
   <% end %>
 
-  <% if @posts.count.zero? %>
+  <% if @posts.!exists? %>
     <p>No posts found.</p>
   <% end %>
 
@@ -39,5 +39,3 @@
 
   <%= render 'posts/paging', page: @page %>
 </div>
-
-
